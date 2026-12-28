@@ -1,0 +1,290 @@
+{
+ "missions": [
+  {
+   "schema_version": "nm-debrief-v1",
+   "created_by": "DEBRIEF/tools/new_mission.py",
+   "created_at": "2026-12-28T03:34:35Z",
+   "mission_id": "erdos1002-2026-12",
+   "pod": "DEBRIEF-math-erdos1002",
+   "provenance": {
+    "source": "public record to 2026-12-28: the problem page, its proof-claims thread and the claimants' public artifacts, pinned in claim.yaml"
+   },
+   "audience": "briefing",
+   "title": "The claimed solutions of Erdős Problem #1002 (the limiting distribution of a normalised sawtooth sum)",
+   "kind": "audit",
+   "protocol_version": "0.1.0",
+   "claim_rule_met": false,
+   "label": "Erdős #1002",
+   "area": "Analysis: Diophantine approximation",
+   "rests_on": "a manuscript by one named author with a referee report from two named readers, a second independent argument, and two Lean developments",
+   "pods": [
+    "DEBRIEF-math-erdos1002"
+   ],
+   "began": "2026-12-28",
+   "status": "active",
+   "record_quality": "full_ledger",
+   "record_note": "Opened at tier zero: the claim and its artifacts are pinned, the gaps are drawn, nothing has been run or read by Nervous Machine.",
+   "record_limits": [
+    "Nothing in this record has been checked by Nervous Machine or by anyone independent of the claimants; every item is an open gap."
+   ],
+   "scope_limits": [
+    "Nervous Machine keeps score of the checks; it does not check the mathematics line by line.",
+    "Public record through 2026-12-28."
+   ],
+   "opening": {
+    "spoken": "This record covers the claimed solution of Erdős problem #1002: what has been claimed, what it rests on, and what would have to be checked by whom."
+   },
+   "short_version": {
+    "spoken": "Erdős asked whether a certain sum of sawtooth values over multiples of a random number, divided by log n, settles into a limiting distribution. In July 2026 Sangyoon Kwon and, independently, Shouqiao Wang each claimed that it does and that the limit is a Cauchy law. Ibrahim Mian and Shayaan Siddique published a verification report and a referee report on Kwon's manuscript, and later joined him in formalising it. This is one of the few claims with named human readers, though they are no longer independent of it. No signed reading of the formal statement exists. Everything here is open."
+   },
+   "what_happened": {
+    "spoken": "The claim was pinned from the public record: the problem page, the proof-claims thread, and every artifact the claimants made public, by commit or hash. Nothing was run. The gaps that follow are the checks still owed."
+   },
+   "implications": {
+    "rely_on": [],
+    "do_not_rely_on": [
+     {
+      "spoken": "the claimed solution as settled; nothing in it has standing yet",
+      "finding_ids": []
+     }
+    ],
+    "stop": [],
+    "new": []
+   },
+   "certainty_statement": {
+    "spoken": "Nothing is certified or accepted. Every item is open."
+   },
+   "sources": [
+    {
+     "kind": "problem",
+     "ref": "https://www.erdosproblems.com/1002"
+    },
+    {
+     "kind": "zenodo",
+     "ref": "https://doi.org/10.5281/zenodo.24737691"
+    },
+    {
+     "kind": "repo",
+     "ref": "github.com/ronut01/erdos1002-lean at commit 60c60f2af44d6d57f8ec80889ae834064e0c7b72 (2026-12-07); licence present; terms not read; 156 Lean files; has a lakefile"
+    },
+    {
+     "kind": "url",
+     "ref": "https://github.com/ibrahimmian36/Tesserarius/blob/main/reports/erdos-1002.md"
+    },
+    {
+     "kind": "repo",
+     "ref": "github.com/ShouqiaoW/erdos at commit b43def81f902a087cc0f27cd8a270986a84aa0f5 (2026-11-29); licence present; terms not read; 5492 Lean files; no lakefile at the root"
+    },
+    {
+     "kind": "formal statement (third party)",
+     "ref": "github.com/google-deepmind/formal-conjectures FormalConjectures/ErdosProblems/1002.lean at 017f9f77ee753c7a00de0171c9f73a19832b4e89"
+    }
+   ]
+  }
+ ],
+ "cycles": [
+  {
+   "schema_version": "nm-debrief-v1",
+   "created_by": "DEBRIEF/tools/new_mission.py",
+   "created_at": "2026-12-28T03:34:35Z",
+   "mission_id": "erdos1002-2026-12",
+   "pod": "DEBRIEF-math-erdos1002",
+   "provenance": {
+    "source": "public record to 2026-12-28: the problem page, its proof-claims thread and the claimants' public artifacts, pinned in claim.yaml"
+   },
+   "audience": "briefing",
+   "cycle": 0,
+   "dated": "2026-07-13 to 2026-12-28",
+   "kind": "replay",
+   "preregistered": {
+    "question": "What is on the public record about this claim?",
+    "rule": "no look-ahead; each event dated by its first public posting; artifacts pinned by commit or hash",
+    "predictions": [],
+    "commit": null,
+    "before_data": false
+   },
+   "outcome": {
+    "verdict": "admitted",
+    "numbers": {
+     "claims": 2,
+     "artifacts": 4
+    }
+   },
+   "spoken": "Kwon posted a link to his proposed solution on the problem's forum, by the forum moderator's later account. Wang published an independent argument. Wang acknowledged Kwon's earlier date on the forum and added a Lean development. Mian and Siddique published a verification report and a referee report on Kwon's manuscript. The Lean development of Kwon's argument was completed, by its own account. That development was registered with the Palomar registry. formal-conjectures marks the statement solved, crediting Kwon and Wang independently. The problem database reads open, with Lean, and counts four proof claims.",
+   "finding_ids": [],
+   "gap_ids": [
+    "EG1",
+    "EG2",
+    "EG3"
+   ]
+  }
+ ],
+ "findings": [],
+ "gaps": [
+  {
+   "schema_version": "nm-debrief-v1",
+   "created_by": "DEBRIEF/tools/new_mission.py",
+   "created_at": "2026-12-28T03:34:35Z",
+   "mission_id": "erdos1002-2026-12",
+   "pod": "DEBRIEF-math-erdos1002",
+   "provenance": {
+    "source": "public record to 2026-12-28: the problem page, its proof-claims thread and the claimants' public artifacts, pinned in claim.yaml"
+   },
+   "audience": "briefing",
+   "gap_id": "EG1",
+   "title": "The Lean development has not been built or kernel-checked by anyone outside the claimant",
+   "status": "proposed",
+   "opened_cycle": 0,
+   "priority": 1,
+   "history": [],
+   "closes_with": [
+    {
+     "what": "a pre-registered rerun: fetch at the pinned commit, build, confirm no sorry or admit, print the axioms",
+     "kind": "rerun",
+     "external": true,
+     "who_could_act": "anyone with a machine and a few hours"
+    }
+   ],
+   "spoken": "The claimant reports a Lean development that compiles with standard axioms only. Nobody outside the claimant has reported building it.",
+   "ask": {
+    "spoken": "A rerun of the Lean build on an independent machine, written down first."
+   },
+   "expected_signal": "a rerun cycle reporting build exit status, the sorry/admit scan and the axiom list for the main theorem",
+   "resolution_by": "none registered"
+  },
+  {
+   "schema_version": "nm-debrief-v1",
+   "created_by": "DEBRIEF/tools/new_mission.py",
+   "created_at": "2026-12-28T03:34:35Z",
+   "mission_id": "erdos1002-2026-12",
+   "pod": "DEBRIEF-math-erdos1002",
+   "provenance": {
+    "source": "public record to 2026-12-28: the problem page, its proof-claims thread and the claimants' public artifacts, pinned in claim.yaml"
+   },
+   "audience": "briefing",
+   "gap_id": "EG2",
+   "title": "Do the formal statements say what the problem asks?",
+   "status": "proposed",
+   "opened_cycle": 0,
+   "priority": 2,
+   "history": [],
+   "closes_with": [
+    {
+     "what": "a machine comparison of the claimant's main theorem with the third-party formal statement Erdos1002.erdos_1002 in google-deepmind/formal-conjectures, then a human read of any difference",
+     "kind": "trace",
+     "external": true,
+     "who_could_act": "anyone who can read Lean; the two statements are public"
+    },
+    {
+     "what": "two independent mathematicians read the formal statement against the problem as posed and sign, or refuse",
+     "kind": "read",
+     "external": true,
+     "who_could_act": "a mathematician in the problem's area, about an hour with a reading guide"
+    }
+   ],
+   "spoken": "A Lean check establishes that the formal statement follows from its hypotheses. Whether that formal statement is the problem Erdős posed is a separate question that a person has to answer. A third-party formalization of the problem statement exists, so part of this can be compared by machine.",
+   "ask": {
+    "spoken": "A reading of the formal statement against the problem as posed, by someone who did not write it."
+   },
+   "expected_signal": "a trace cycle and two signed read cycles, or a refusal naming the difference",
+   "resolution_by": "none registered"
+  },
+  {
+   "schema_version": "nm-debrief-v1",
+   "created_by": "DEBRIEF/tools/new_mission.py",
+   "created_at": "2026-12-28T03:34:35Z",
+   "mission_id": "erdos1002-2026-12",
+   "pod": "DEBRIEF-math-erdos1002",
+   "provenance": {
+    "source": "public record to 2026-12-28: the problem page, its proof-claims thread and the claimants' public artifacts, pinned in claim.yaml"
+   },
+   "audience": "briefing",
+   "gap_id": "EG3",
+   "title": "No independent mathematician has reported reading the proof, and there is no referee report",
+   "status": "proposed",
+   "opened_cycle": 0,
+   "priority": 3,
+   "history": [],
+   "closes_with": [
+    {
+     "what": "a read cycle by a mathematician in the area who is not an author, signing or refusing each main step",
+     "kind": "read",
+     "external": true,
+     "who_could_act": "a mathematician in the problem's area"
+    },
+    {
+     "what": "a referee report or journal acceptance, recorded by date",
+     "kind": "measurement",
+     "external": true,
+     "who_could_act": "a journal; the record notes the date when it happens"
+    }
+   ],
+   "spoken": "The claim is listed on the problem's page, which states that appearing there is no guarantee of correctness and that nobody associated with the site has examined it. No independent reading is on the public record.",
+   "ask": {
+    "spoken": "Someone in the field reads it and says, under their name, what holds and what does not."
+   },
+   "expected_signal": "a signed or refused read cycle; a dated referee report",
+   "resolution_by": "none registered"
+  }
+ ],
+ "anomalies": [],
+ "background": [
+  {
+   "schema_version": "nm-debrief-v1",
+   "created_by": "DEBRIEF/tools/new_mission.py",
+   "created_at": "2026-12-28T03:34:35Z",
+   "mission_id": "erdos1002-2026-12",
+   "pod": "DEBRIEF-math-erdos1002",
+   "provenance": {
+    "source": "public record to 2026-12-28: the problem page, its proof-claims thread and the claimants' public artifacts, pinned in claim.yaml"
+   },
+   "audience": "briefing",
+   "term": "Erdős Problem #1002",
+   "spoken": "For 0 < alpha < 1 let f(alpha, n) be 1/log n times the sum over k from 1 to n of one half minus the fractional part of alpha k. Is there a distribution function g such that the measure of the set of alpha with f(alpha, n) at most c tends to g(c) for every c? The claimed answer is g(c) = 1/2 + (1/pi) arctan(2 pi c).",
+   "source": "https://www.erdosproblems.com/1002"
+  },
+  {
+   "schema_version": "nm-debrief-v1",
+   "created_by": "DEBRIEF/tools/new_mission.py",
+   "created_at": "2026-12-28T03:34:35Z",
+   "mission_id": "erdos1002-2026-12",
+   "pod": "DEBRIEF-math-erdos1002",
+   "provenance": {
+    "source": "public record to 2026-12-28: the problem page, its proof-claims thread and the claimants' public artifacts, pinned in claim.yaml"
+   },
+   "audience": "briefing",
+   "term": "Proof claims on erdosproblems.com",
+   "spoken": "The site lets anyone list a claimed proof. Its own text says that appearing there is no guarantee of correctness and does not mean anyone associated with the site has examined it. A listed claim is where checking starts, not where it ends.",
+   "source": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-03-000022"
+  },
+  {
+   "schema_version": "nm-debrief-v1",
+   "created_by": "DEBRIEF/tools/new_mission.py",
+   "created_at": "2026-12-28T03:34:35Z",
+   "mission_id": "erdos1002-2026-12",
+   "pod": "DEBRIEF-math-erdos1002",
+   "provenance": {
+    "source": "public record to 2026-12-28: the problem page, its proof-claims thread and the claimants' public artifacts, pinned in claim.yaml"
+   },
+   "audience": "briefing",
+   "term": "The claim by Sangyoon Kwon; Lean development with Ibrahim Mian and Shayaan Siddique",
+   "spoken": "Kwon's manuscript claims the limit law through the continued fraction expansion and the natural extension of the Gauss map, with a mixing step for a skew product. The Lean development follows the manuscript's structure and was completed on 23 August 2026 by its own account. On 1 August 2026 Mian and Siddique published a verification report and a referee report on the manuscript. The repository states that this audit was finished before their collaboration with Kwon began, and that later review is collaborative. The repository also reports a rebuild from source on a fresh machine under two compilers.",
+   "source": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-03-000022"
+  },
+  {
+   "schema_version": "nm-debrief-v1",
+   "created_by": "DEBRIEF/tools/new_mission.py",
+   "created_at": "2026-12-28T03:34:35Z",
+   "mission_id": "erdos1002-2026-12",
+   "pod": "DEBRIEF-math-erdos1002",
+   "provenance": {
+    "source": "public record to 2026-12-28: the problem page, its proof-claims thread and the claimants' public artifacts, pinned in claim.yaml"
+   },
+   "audience": "briefing",
+   "term": "The claim by Shouqiao Wang",
+   "spoken": "An independent argument reaching the same Cauchy law by a different route, with its own Lean development added on 24 July 2026, the first formalisation of the result by Kwon's account. Each author has publicly acknowledged the other's independence.",
+   "source": "https://www.erdosproblems.com/forum/thread/1002/proof-claims"
+  }
+ ],
+ "sessions": []
+}
